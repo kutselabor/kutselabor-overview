@@ -50,11 +50,12 @@ flowchart TB
 
 ## Kasutajate privaatsus
 
-- Portaal hoiab kasutaja kohta ainult seda, mida töö jaoks vaja on: nimi, e-post, rühmad ja tema masinad.
-- Kui õpetaja vaatab õpilase portaali või võtab sessiooni üle, **näeb õpilane seda** ja kõik tegevused logitakse.
+- Portaal hoiab nime, e-posti, rühmi ja masinaid ning seda, mis portaali kasutamisel tekib: sisselogimised ja
+  tegevused (koos IP-aadressiga), laborite tulemused, vestlus, tagasiside ja kasutusstatistika.
+- Kui õpetaja võtab õpilase sessiooni üle, **näeb õpilane seda** portaalis. Õpetaja saab õpilase portaali ka ainult
+  vaadata; selle kohta õpilane eraldi teadet ei saa. Mõlemad jäävad auditilogisse.
 - Õpetaja ei saa õpilase nimel muuta tema SSH võtmeid, parooli ega kaheastmelist kinnitust.
-- Kasutaja isikuandmed saab kustutada, kui kasutaja lahkub.
-- Portaalis tuleb nõustuda kasutustingimustega.
+- Administraator saab lahkunud kasutaja isikuandmed kustutada. Auditilogi vanu ridu ei muudeta.
 
 ## Mida õpilane tohib teha?
 
