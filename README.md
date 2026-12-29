@@ -285,7 +285,7 @@ flowchart BT
 | Proxmox SDN (VXLAN) | Õpilaste privaatvõrgud, mis töötavad üle kogu klastri |
 | Proxmox HA ja live migration | Olulised teenused käivituvad rikke korral teises sõlmes; hoolduse ajaks liiguvad masinad töö käigus teise sõlme |
 
-### Salvestus
+### Salvestustarkvara
 
 | Tehnoloogia | Milleks |
 |---|---|
@@ -293,7 +293,7 @@ flowchart BT
 | [TrueNAS](https://www.truenas.com/) (ZFS) | Suur võrgusalvestus (NFS) suurtele ketastele, varukoopiatele ja ISO-failidele |
 | Proxmox varundus | Regulaarsed masinate ja teenuste varukoopiad |
 
-### TechnoTLN portaal
+### Portaali tehnoloogiad
 
 Portaal on labori enda arendatud veebirakendus. Selle kohta on eraldi peatükk allpool: [TechnoTLN portaal](#technotln-portaal).
 
